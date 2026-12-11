@@ -15,11 +15,11 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/anigam-tech-lead/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" height="30"/></a>
-<a href="mailto:anigam1184@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-red?logo=gmail" height="30"/></a>
-<a href="https://topmate.io/anurag_bytecraft"><img src="https://img.shields.io/badge/TopMate-Book_Session-black" height="30"/></a>
-<a href="https://medium.com/@anurag_bytecraft"><img src="https://img.shields.io/badge/Medium-Read-black?logo=medium" height="30"/></a>
-<a href="https://stackoverflow.com/users/32068973/anurag-nigam?tab=profile"><img src="https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow" height="30"/></a>
+<a href="https://www.linkedin.com/in/anigam-tech-lead/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" height="60"/></a>
+<a href="mailto:anigam1184@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-red?logo=gmail" height="60"/></a>
+<a href="https://topmate.io/anurag_bytecraft"><img src="https://img.shields.io/badge/TopMate-Book_Session-black" height="60"/></a>
+<a href="https://medium.com/@anurag_bytecraft"><img src="https://img.shields.io/badge/Medium-Read-black?logo=medium" height="60"/></a>
+<a href="https://stackoverflow.com/users/32068973/anurag-nigam?tab=profile"><img src="https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow" height="60"/></a>
 
 ---
 

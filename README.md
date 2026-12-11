@@ -1,7 +1,7 @@
 # <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="35" /> Hello From The Backend <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Handshake.gif" width="50" />
 
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/coding.gif" width="40" /> **Anurag Nigam – Technical Architect | Staff Engineer** 🚀  
-*"Designing scalable distributed systems & intelligent backend platforms with GenAI."*
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/coding.gif" width="40" /> **Anurag Nigam – Staff Engineer | Systems Architect** 🚀  
+*"Building at the intersection of scalable distributed systems, software architecture & AI."*
 
 ---
 

@@ -122,7 +122,7 @@
 <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="intellij" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
-<a href="https://www.sublimetext.com/" target="_blank" rel="noreferrer"> <img src="https://e7.pngegg.com/pngimages/662/600/png-clipart-sublime-text-computer-icons-others-miscellaneous-angle.png" alt="sublime" width="60" height="60"/> </a> &nbsp;&nbsp;&nbsp;
+<a href="https://www.sublimetext.com/" target="_blank" rel="noreferrer"> <img src="https://e7.pngegg.com/pngimages/662/600/png-clipart-sublime-text-computer-icons-others-miscellaneous-angle.png" alt="sublime" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a>
 </td>
 </tr>

@@ -39,7 +39,7 @@
 
 <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/tech-stack.gif" width="90" align="left" />
 
-## What I Build With <sub>[Engineering | Platform Stack]</sub> <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Build.gif" width="120" />
+## What I Build With <sub>[Engineering | Platform Stack]</sub> <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Build.gif" width="60" />
 
 <br clear="left"/>
 

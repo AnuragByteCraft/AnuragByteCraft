@@ -15,7 +15,7 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/anigam-tech-lead/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" height="60"/></a>
+<a href="https://www.linkedin.com/in/anuragnigam-eng/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" height="60"/></a>
 <a href="mailto:anigam1184@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-red?logo=gmail" height="60"/></a>
 <a href="https://topmate.io/anurag_bytecraft"><img src="https://img.shields.io/badge/TopMate-Book_Session-black" height="60"/></a>
 <a href="https://medium.com/@anurag_bytecraft"><img src="https://img.shields.io/badge/Medium-Read-black?logo=medium" height="60"/></a>
@@ -75,7 +75,7 @@
 </td>
 </tr>
 <tr>
-<td style="padding: 12px; vertical-align: middle;"><strong>🗄️ Databases & Data Storage</strong></td>
+<td style="padding: 12px; vertical-align: middle;"><strong>🗄️ Databases & Storage</strong></td>
 <td style="padding: 12px;">
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
@@ -105,17 +105,18 @@
 </td>
 </tr>
 <tr>
-<td style="padding: 12px; vertical-align: middle;"><strong>🚀 DevOps & CI/CD Pipeline</strong></td>
+<td style="padding: 12px; vertical-align: middle;"><strong>🚀 DevOps & CI/CD</strong></td>
 <td style="padding: 12px;">
 <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://gitlab.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="gitlab" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
+<a href="https://maven.apache.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="maven" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://gradle.org/"><img src="https://raw.githubusercontent.com/AnuragByteCraft/AnuragByteCraft/main/assets/icons/gradle.svg" alt="gradle" width="40" height="40"/></a>
 </td>
 </tr>
 <tr style="background-color: #f6f8fa;">
-<td style="padding: 12px; vertical-align: middle;"><strong>📊 Monitoring & Observability Tools</strong></td>
+<td style="padding: 12px; vertical-align: middle;"><strong>📊 Monitoring & Observability</strong></td>
 <td style="padding: 12px;">
 <a href="https://prometheus.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" alt="prometheus" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
@@ -125,7 +126,7 @@
 </td>
 </tr>
 <tr>
-<td style="padding: 12px; vertical-align: middle;"><strong>🛠️ Development & Testing Tools</strong></td>
+<td style="padding: 12px; vertical-align: middle;"><strong>🛠️ Development & Testing</strong></td>
 <td style="padding: 12px;">
 <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="intellij" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
@@ -135,7 +136,7 @@
 </td>
 </tr>
 <tr style="background-color: #f6f8fa;">
-<td style="padding: 12px; vertical-align: middle;"><strong>📋 Project Management & Collaboration</strong></td>
+<td style="padding: 12px; vertical-align: middle;"><strong>📋 Engineering Collaboration</strong></td>
 <td style="padding: 12px;">
 <a href="https://www.atlassian.com/software/jira" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/atlassian_jira/atlassian_jira-icon.svg" alt="jira" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://www.bugzilla.org/" target="_blank" rel="noreferrer"> <img src="https://www.bugzilla.org/assets/img/logo-header.svg" alt="bugzilla" width="40" height="40"/> </a>

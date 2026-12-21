@@ -99,9 +99,9 @@
 <tr>
 <td style="padding: 12px; vertical-align: middle;"><strong>🤖 GenAI & Agentic Systems</strong></td>
 <td style="padding: 12px;">
-<a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" height="28"/></a> &nbsp;&nbsp;
-<a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white" height="28"/></a> &nbsp;&nbsp;
-<a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-black?style=flat" height="28"/></a>
+<a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" height="40"/></a> &nbsp;&nbsp;
+<a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white" height="40"/></a> &nbsp;&nbsp;
+<a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-black?style=flat" height="40"/></a>
 </td>
 </tr>
 <tr>

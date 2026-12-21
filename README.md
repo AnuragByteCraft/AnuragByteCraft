@@ -183,19 +183,19 @@
   <table align="center" cellpadding="10" cellspacing="0">
     <tr>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="150" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
       </td>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="150" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
       </td>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="150" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
       </td>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="150" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
       </td>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="150" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
       </td>
     </tr>
     <tr>
@@ -230,19 +230,19 @@
   <table align="center" cellpadding="10" cellspacing="0">
     <tr>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="150" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
       </td>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="150" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
       </td>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="150" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
       </td>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="150" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
       </td>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="150" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
       </td>
     </tr>
     <tr>
@@ -289,7 +289,7 @@
 @@   ❮/ \`-'/ \❯                                       @@
 @@     _/`U'\_                                         @@
 @@    ( .   . )     .----------------------------.     @@
-@@   / /     \ \    | while( ! (succed=try() ) ) |     @@
+@@   / /     \ \    | while( ! (succeed=try() ) ) |     @@
 @@    \ |  ,  | /    '----------------------------'    @@
 @@     \|=====|/                                       @@
 @@     |_.^._|                                         @@
@@ -307,10 +307,14 @@
 
 <br>
 
-<!--🪳ROACH&🕷️SPIDER--> 
-<p align="left">
-<img src="https://media.giphy.com/media/2fC8cduAc35UIAxHDE/giphy.gif" width="150">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://c.tenor.com/3dgbcMt6Kx4AAAAi/spider-insect.gif" width="40">
- 
-<!--🦶FOOTER--> 
+<!--🪳ROACH&🕷️SPIDER-->
+<p>
+  <img align="left" src="https://media.giphy.com/media/2fC8cduAc35UIAxHDE/giphy.gif" width="150"/>
+  <img align="right" src="https://c.tenor.com/3dgbcMt6Kx4AAAAi/spider-insect.gif" width="40"/>
+</p>
+
+<br clear="all"/>
+
+<!--🦶FOOTER-->
 <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%">
 

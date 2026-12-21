@@ -180,38 +180,38 @@
 <br clear="left"/>
 
 <p align="center">
-  <table align="center" cellpadding="10" cellspacing="0">
+  <table align="center" width="100%" cellpadding="10" cellspacing="0">
     <tr>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
       </td>
     </tr>
     <tr>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://img.shields.io/badge/Innovation-Award-gold?style=flat-square"/>
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://img.shields.io/badge/MVP-Award-silver?style=flat-square"/>
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://img.shields.io/badge/Dream_Team-Award-orange?style=flat-square"/>
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://img.shields.io/badge/Spot-Award-blue?style=flat-square"/>
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://img.shields.io/badge/Excellence-Award-purple?style=flat-square"/>
       </td>
     </tr>
@@ -227,38 +227,38 @@
 <br clear="left"/>
 
 <p align="center">
-  <table align="center" cellpadding="10" cellspacing="0">
+  <table align="center" width="100%" cellpadding="10" cellspacing="0">
     <tr>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
       </td>
     </tr>
     <tr>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://img.shields.io/badge/RGPV-CS_Engineering-orange?style=flat-square"/>
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://img.shields.io/badge/IIT_Guwahati-GenAI_&_ML-blue?style=flat-square"/>
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://img.shields.io/badge/IBM-GenAI_Professional-darkblue?style=flat-square"/>
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://img.shields.io/badge/Scaler-Software_Architecture-red?style=flat-square"/>
       </td>
-      <td align="center">
+      <td align="center" width="20%">
         <img src="https://img.shields.io/badge/Envestnet-FTM-green?style=flat-square"/>
       </td>
     </tr>

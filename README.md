@@ -86,7 +86,7 @@
 </td>  
 </tr>
 <tr style="background-color: #f6f8fa;">
-<td style="padding: 12px; vertical-align: middle;"><strong>🤖 AI/ML & GenAI Frameworks</strong></td>
+<td style="padding: 12px; vertical-align: middle;"><strong>🧠 AI/ML & Computer Vision</strong></td>
 <td style="padding: 12px;">
 <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
@@ -94,6 +94,14 @@
 <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> &nbsp;&nbsp;&nbsp;
 <a href="https://numpy.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a>
+</td>
+</tr>
+<tr>
+<td style="padding: 12px; vertical-align: middle;"><strong>🤖 GenAI & Agentic Systems</strong></td>
+<td style="padding: 12px;">
+<a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" height="28"/></a> &nbsp;&nbsp;
+<a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white" height="28"/></a> &nbsp;&nbsp;
+<a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-black?style=flat" height="28"/></a>
 </td>
 </tr>
 <tr>

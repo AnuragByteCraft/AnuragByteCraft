@@ -183,19 +183,19 @@
   <table align="center" width="100%" cellpadding="10" cellspacing="0">
     <tr>
       <td align="center" width="20%">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120"/><br/><img src="./assets/icons/spacer.svg" width="160" height="1" alt=""/>
       </td>
       <td align="center" width="20%">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120"/><br/><img src="./assets/icons/spacer.svg" width="160" height="1" alt=""/>
       </td>
       <td align="center" width="20%">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120"/><br/><img src="./assets/icons/spacer.svg" width="160" height="1" alt=""/>
       </td>
       <td align="center" width="20%">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120"/><br/><img src="./assets/icons/spacer.svg" width="160" height="1" alt=""/>
       </td>
       <td align="center" width="20%">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Trophy.gif" width="120"/><br/><img src="./assets/icons/spacer.svg" width="160" height="1" alt=""/>
       </td>
     </tr>
     <tr>
@@ -230,19 +230,19 @@
   <table align="center" width="100%" cellpadding="10" cellspacing="0">
     <tr>
       <td align="center" width="20%">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120"/><br/><img src="./assets/icons/spacer.svg" width="160" height="1" alt=""/>
       </td>
       <td align="center" width="20%">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120"/><br/><img src="./assets/icons/spacer.svg" width="160" height="1" alt=""/>
       </td>
       <td align="center" width="20%">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120"/><br/><img src="./assets/icons/spacer.svg" width="160" height="1" alt=""/>
       </td>
       <td align="center" width="20%">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120"/><br/><img src="./assets/icons/spacer.svg" width="160" height="1" alt=""/>
       </td>
       <td align="center" width="20%">
-        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120" />
+        <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/Certificate.gif" width="120"/><br/><img src="./assets/icons/spacer.svg" width="160" height="1" alt=""/>
       </td>
     </tr>
     <tr>

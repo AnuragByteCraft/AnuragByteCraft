@@ -33,7 +33,23 @@
 
 <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="20" /> I combine hands-on engineering with technical strategy and architectural ownership, leading cross-organizational initiatives from concept to production, establishing engineering standards and mentoring engineers.
 
+---
 
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/work1.gif" width="120" align="left" />
+
+## Ideas Brought to Life <sub>[High-Impact Work]</sub> <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/work.gif" width="55" />
+
+<br clear="left"/>
+
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> 🤖 **Agentic AI & Trustworthy Multi-Agent Systems:** Architected a distributed multi-agent system with async orchestration, contextual reasoning, RCA, human-in-the-loop remediation, deterministic guardrails, LLM-assisted knowledge curation and independent answer audit. Handles 200 investigations/day at 97% agent execution success, helping cut MTTR by 30%.
+
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> ☁️ **Cross-Cloud Observability & Diagnostics Platform:** Engineered cloud-agnostic platforms across AWS and GCP, unifying infrastructure discovery, topology, telemetry, MCP tool access and intelligent incident routing. Serves ~1,500 engineers/week and reduces manual infrastructure diagnostic time by 95%.
+
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> 🎬 **Creative AI & Multimodal Media Platforms:** Architected enterprise AI services for HD/4K upscaling, video segmentation, background removal, avatar generation and multilingual dubbing using PyTorch, computer vision, neural speech synthesis and distributed GPU processing. Scaled background removal to 50K videos/day and cut upscaling GPU memory by 75%.
+
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> 🏦 **Event-Driven Banking Platform:** Modernized legacy banking data platforms using Kafka, Flink and MongoDB, engineering real-time mainframe event pipelines to reduce system dependencies, improve availability and accelerate financial data access.
+
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> 📊 **Large-Scale Financial Data Aggregation Platform:** Designed and scaled Java-based financial data systems using parallel and progressive aggregation with single-login multi-account discovery, reducing five-account onboarding time from 10 to 2 minutes and increasing newly linked accounts by 6×.
 
 ---
 
@@ -143,24 +159,6 @@
 </td>
 </tr>
 </table>
-
----
-
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/work1.gif" width="120" align="left" />
-
-## Ideas Brought to Life <sub>[High-Impact Work]</sub> <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/work.gif" width="55" />
-
-<br clear="left"/>
-
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> 🤖 **Agentic AI & Trustworthy Multi-Agent Systems:** Architected a distributed multi-agent system with async orchestration, contextual reasoning, RCA, human-in-the-loop remediation, deterministic guardrails, LLM-assisted knowledge curation and independent answer audit. Handles 200 investigations/day at 97% agent execution success, helping cut MTTR by 30%.
-
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> ☁️ **Cross-Cloud Observability & Diagnostics Platform:** Engineered cloud-agnostic platforms across AWS and GCP, unifying infrastructure discovery, topology, telemetry, MCP tool access and intelligent incident routing. Serves ~1,500 engineers/week and reduces manual infrastructure diagnostic time by 95%.
-
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> 🎬 **Creative AI & Multimodal Media Platforms:** Architected enterprise AI services for HD/4K upscaling, video segmentation, background removal, avatar generation and multilingual dubbing using PyTorch, computer vision, neural speech synthesis and distributed GPU processing. Scaled background removal to 50K videos/day and cut upscaling GPU memory by 75%.
-
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> 🏦 **Event-Driven Banking Platform:** Modernized legacy banking data platforms using Kafka, Flink and MongoDB, engineering real-time mainframe event pipelines to reduce system dependencies, improve availability and accelerate financial data access.
-
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> 📊 **Large-Scale Financial Data Aggregation Platform:** Designed and scaled Java-based financial data systems using parallel and progressive aggregation with single-login multi-account discovery, reducing five-account onboarding time from 10 to 2 minutes and increasing newly linked accounts by 6×.
 
 ---
 

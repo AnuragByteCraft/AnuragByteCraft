@@ -152,7 +152,7 @@
 
 <br clear="left"/>
 
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> 🤖 **Agentic AI & Trustworthy Multi-Agent Systems:** Architected a distributed multi-agent system combining async orchestration, contextual reasoning, RCA and human-in-the-loop remediation, with deterministic guardrails, LLM-assisted knowledge curation and independent response evaluation. Supports 200 investigations/day with 97% agent execution success, contributing to a 30% reduction in MTTR.
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> 🤖 **Agentic AI & Trustworthy Multi-Agent Systems:** Architected a distributed multi-agent system combining async orchestration, contextual reasoning, RCA and human-in-the-loop remediation, with deterministic guardrails, LLM-assisted knowledge curation and independent response evaluation. Supports 200 investigations/day with 97% agent execution success, contributing to 30% lower MTTR.
 
 <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="25" /> ☁️ **Cross-Cloud Observability & Diagnostics Platform:** Engineered cloud-agnostic platforms across AWS and GCP, unifying infrastructure discovery, topology, telemetry, MCP tool access and intelligent incident routing. Serves ~1,500 engineers/week and reduces manual infrastructure diagnostic time by 95%.
 

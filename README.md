@@ -25,13 +25,13 @@
 
 ## <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif" width="45" /> Engineering Identity <sub>[The Way I Build]</sub> <img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/About.gif" width="55" />
 
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="20" /> I am a GenAI-focused Engineering Architect with deep expertise in distributed systems, cloud-native platforms, and AI-driven media     technologies, with strong experience across the BFSI domain as well.
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="20" /> I am a Staff Software Engineer specializing in Agentic AI, distributed systems and cloud-native platforms, with extensive experience across Enterprise Cloud, Creative AI and FinTech.
 
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="20" /> I design and scale high-performance backend systems, translating complex business requirements into resilient, secure, and cost-efficient architectures.
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="20" /> I design and scale high-performance backend systems and cross-cloud platforms, balancing architectural simplicity, scalability, observability, reliability and cost efficiency.
 
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="20" /> A patent-pending innovator, I have led and built solutions that have generated multi-million-dollar ($M+) business value, bridging cutting-edge AI capabilities with real-world enterprise impact.
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="20" /> I build enterprise-grade AI systems spanning multi-agent orchestration, contextual reasoning, agentic remediation and trustworthy AI, translating emerging AI capabilities into practical, production-ready solutions.
 
-<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="20" /> Currently deepening expertise in enterprise-grade GenAI systems, focusing on scalable LLM architectures, retrieval-augmented generation, and AI platform engineering.
+<img src="https://raw.githubusercontent.com/AnuragByteCraft/genai-lab/main/assets/keypoint.gif" width="20" /> I combine hands-on engineering with technical strategy and architectural ownership, leading cross-organizational initiatives from concept to production, establishing engineering standards and mentoring engineers.
 
 
 
